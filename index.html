@@ -439,6 +439,32 @@
   }
   .modal-btn.confirm:active{ background:#000; }
   .modal-btn.cancel:active{ background:var(--line); }
+
+  /* ===== Winter checklist ===== */
+  .winter-list{
+    list-style:none;
+    margin:10px 0 2px;
+    padding:0;
+  }
+  .winter-list li{
+    font-size:13.5px;
+    line-height:1.7;
+    color:var(--ink);
+    padding-left:22px;
+    position:relative;
+  }
+  .winter-list li::before{
+    content:"✓";
+    position:absolute;
+    left:2px;
+    color:var(--pop);
+    font-weight:800;
+  }
+  .winter-note{
+    font-size:12px;
+    color:var(--ink-soft);
+    margin:8px 0 0;
+  }
 </style>
 </head>
 <body>
@@ -465,6 +491,23 @@
   </div>
 
   <div id="cardList"></div>
+
+  <div class="card">
+    <div class="card-top">
+      <div class="card-label">
+        <div class="card-icon">❄️</div>
+        <div class="card-title">冬のチェックリスト</div>
+      </div>
+    </div>
+    <ul class="winter-list">
+      <li>室温は18〜22℃を目安に</li>
+      <li>湿度は40〜60%を目安に</li>
+      <li>ヒーターの周りに物や毛布を置かない</li>
+      <li>コードやプラグに傷みがないか確認する</li>
+      <li>まおちゃんがヒーターに近づきすぎていないか見る</li>
+    </ul>
+    <p class="winter-note">目安の数字だよ。体調が気になるときは病院に相談してね。</p>
+  </div>
 
   <div class="footer-card">
     <div class="footer-cat-photo"></div>
